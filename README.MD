@@ -40,6 +40,8 @@ El sistema tiene como objetivo primordial brindar asesoramiento a personas que d
 
 A través de una serie de preguntas simples, el usuario ingresa las condiciones reales de su entorno y el sistema evalúa su base de conocimientos mediante un motor de inferencia basado en reglas para determinar qué especies vegetales son viables, justificando cada recomendación de manera clara y accesible.
 
+**Link a stremlit: ** https://sistema-experto-para-seleccion-de-cultivos-en-huertas-urbanas.streamlit.app/
+
 ### 2. Dominio y Problema
 
 - **Dominio:** Agricultura urbana agroecológica aplicada a patios, balcones, terrazas, canteros y macetas (con foco en la región del AMBA).
